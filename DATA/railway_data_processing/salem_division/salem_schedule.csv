@@ -1,0 +1,700 @@
+train_number,station_code,serial_number,station_name,route_number,arrival_time,departure_time,halt_time_minutes,distance_from_origin,day_of_journey,source
+11013,SA,28,SALEM JN,1,03:37,03:40,3.0,1337,3,schedules_dict.json
+11013,ED,29,ERODE JN,1,04:35,04:40,5.0,1400,3,schedules_dict.json
+11013,TUP,30,TIRUPPUR,1,05:28,05:30,2.0,1450,3,schedules_dict.json
+11014,TUP,2,TIRUPPUR,1,09:33,09:35,2.0,51,1,schedules_dict.json
+11014,ED,3,ERODE JN,1,10:20,10:25,5.0,101,1,schedules_dict.json
+11014,SA,4,SALEM JN,1,11:20,11:25,5.0,164,1,schedules_dict.json
+11021,SA,26,SALEM JN,1,03:20,03:30,10.0,1429,3,schedules_dict.json
+11021,NMKL,27,NAMAKKAL,1,04:29,04:30,1.0,1481,3,schedules_dict.json
+11021,KRR,28,KARUR,1,05:18,05:20,2.0,1514,3,schedules_dict.json
+11022,KRR,7,KARUR,1,20:08,20:10,2.0,297,1,schedules_dict.json
+11022,NMKL,8,NAMAKKAL,1,20:44,20:45,1.0,331,1,schedules_dict.json
+11022,SA,9,SALEM JN,1,22:05,22:15,10.0,382,1,schedules_dict.json
+12083,KRR,6,KARUR,1,18:18,18:20,2.0,196,1,schedules_dict.json
+12083,ED,7,ERODE JN,1,19:18,19:20,2.0,262,1,schedules_dict.json
+12083,TUP,8,TIRUPPUR,1,20:03,20:05,2.0,312,1,schedules_dict.json
+12083,IGU,9,IRUGUR,1,20:29,20:30,1.0,345,1,schedules_dict.json
+12084,IGU,2,IRUGUR,1,07:29,07:30,1.0,18,1,schedules_dict.json
+12084,TUP,3,TIRUPPUR,1,07:53,07:55,2.0,51,1,schedules_dict.json
+12084,ED,4,ERODE JN,1,08:38,08:40,2.0,101,1,schedules_dict.json
+12084,KRR,5,KARUR,1,09:28,09:30,2.0,166,1,schedules_dict.json
+12243,SA,4,SALEM JN,1,11:28,11:30,2.0,334,1,schedules_dict.json
+12243,ED,5,ERODE JN,1,12:22,12:25,3.0,396,1,schedules_dict.json
+12243,TUP,6,TIRUPPUR,1,13:08,13:10,2.0,446,1,schedules_dict.json
+12244,TUP,2,TIRUPPUR,1,15:43,15:45,2.0,51,1,schedules_dict.json
+12244,ED,3,ERODE JN,1,16:32,16:35,3.0,101,1,schedules_dict.json
+12244,SA,4,SALEM JN,1,17:23,17:25,2.0,164,1,schedules_dict.json
+12257,SA,5,SALEM JN,1,01:10,01:12,2.0,225,2,schedules_dict.json
+12257,ED,6,ERODE JN,1,02:12,02:15,3.0,288,2,schedules_dict.json
+12257,PGT,8,PALAKKAD JN,1,05:05,05:10,5.0,443,2,schedules_dict.json
+12258,PGT,12,PALAKKAD JN,1,00:07,00:10,3.0,365,2,schedules_dict.json
+12258,ED,14,ERODE JN,1,03:10,03:15,5.0,520,2,schedules_dict.json
+12258,SA,15,SALEM JN,1,04:12,04:15,3.0,583,2,schedules_dict.json
+12507,PGT,11,PALAKKAD JN,1,00:07,00:10,3.0,372,2,schedules_dict.json
+12507,TUP,13,TIRUPPUR,1,02:18,02:20,2.0,476,2,schedules_dict.json
+12507,ED,14,ERODE JN,1,03:10,03:15,5.0,527,2,schedules_dict.json
+12507,SA,15,SALEM JN,1,04:12,04:15,3.0,589,2,schedules_dict.json
+12508,SA,42,SALEM JN,1,08:27,08:30,3.0,3329,4,schedules_dict.json
+12508,ED,43,ERODE JN,1,09:35,09:40,5.0,3392,4,schedules_dict.json
+12508,TUP,44,TIRUPPUR,1,10:28,10:30,2.0,3442,4,schedules_dict.json
+12508,PGT,46,PALAKKAD JN,1,12:47,12:50,3.0,3546,4,schedules_dict.json
+12511,SA,38,SALEM JN,1,03:52,03:55,3.0,2674,3,schedules_dict.json
+12511,ED,39,ERODE JN,1,04:55,05:00,5.0,2736,3,schedules_dict.json
+12511,TUP,40,TIRUPPUR,1,05:43,05:45,2.0,2787,3,schedules_dict.json
+12511,PGT,42,PALAKKAD JN,1,07:55,08:00,5.0,2891,3,schedules_dict.json
+12512,PGT,16,PALAKKAD JN,1,13:45,13:50,5.0,351,1,schedules_dict.json
+12512,TUP,18,TIRUPPUR,1,16:08,16:10,2.0,456,1,schedules_dict.json
+12512,ED,19,ERODE JN,1,17:00,17:05,5.0,506,1,schedules_dict.json
+12512,SA,20,SALEM JN,1,18:02,18:05,3.0,568,1,schedules_dict.json
+12515,TUP,2,TIRUPPUR,1,22:23,22:25,2.0,51,1,schedules_dict.json
+12515,ED,3,ERODE JN,1,23:05,23:10,5.0,101,1,schedules_dict.json
+12515,SA,4,SALEM JN,1,00:02,00:05,3.0,164,2,schedules_dict.json
+12516,SA,42,SALEM JN,1,08:27,08:30,3.0,3329,4,schedules_dict.json
+12516,ED,43,ERODE JN,1,09:35,09:40,5.0,3392,4,schedules_dict.json
+12516,TUP,44,TIRUPPUR,1,10:28,10:30,2.0,3442,4,schedules_dict.json
+12521,SA,47,SALEM JN,1,03:52,03:55,3.0,3068,4,schedules_dict.json
+12521,ED,48,ERODE JN,1,04:55,05:00,5.0,3131,4,schedules_dict.json
+12521,TUP,49,TIRUPPUR,1,05:43,05:45,2.0,3181,4,schedules_dict.json
+12521,PGT,51,PALAKKAD JN,1,07:55,08:00,5.0,3286,4,schedules_dict.json
+12522,PGT,9,PALAKKAD JN,1,13:45,13:50,5.0,152,1,schedules_dict.json
+12522,TUP,11,TIRUPPUR,1,16:08,16:10,2.0,256,1,schedules_dict.json
+12522,ED,12,ERODE JN,1,17:00,17:05,5.0,307,1,schedules_dict.json
+12522,SA,13,SALEM JN,1,18:02,18:05,3.0,369,1,schedules_dict.json
+12601,SA,7,SALEM JN,1,00:57,01:00,3.0,334,2,schedules_dict.json
+12601,ED,8,ERODE JN,1,02:02,02:05,3.0,396,2,schedules_dict.json
+12601,TUP,9,TIRUPPUR,1,02:48,02:50,2.0,446,2,schedules_dict.json
+12601,PTJ,10,PODANUR JN,1,03:39,03:40,1.0,490,2,schedules_dict.json
+12601,PGT,11,PALAKKAD JN,1,04:32,04:35,3.0,538,2,schedules_dict.json
+12602,PGT,22,PALAKKAD JN,1,20:27,20:30,3.0,351,1,schedules_dict.json
+12602,PTJ,23,PODANUR JN,1,21:54,21:55,1.0,400,1,schedules_dict.json
+12602,TUP,24,TIRUPPUR,1,22:43,22:45,2.0,443,1,schedules_dict.json
+12602,ED,25,ERODE JN,1,23:35,23:40,5.0,493,1,schedules_dict.json
+12602,SA,26,SALEM JN,1,00:37,00:40,3.0,556,2,schedules_dict.json
+12623,SA,3,SALEM JN,1,00:12,00:15,3.0,334,2,schedules_dict.json
+12623,ED,4,ERODE JN,1,01:10,01:15,5.0,396,2,schedules_dict.json
+12623,PGT,6,PALAKKAD JN,1,03:52,03:55,3.0,551,2,schedules_dict.json
+12624,PGT,15,PALAKKAD JN,1,22:17,22:20,3.0,372,1,schedules_dict.json
+12624,ED,17,ERODE JN,1,01:17,01:20,3.0,527,2,schedules_dict.json
+12624,SA,18,SALEM JN,1,02:12,02:15,3.0,589,2,schedules_dict.json
+12625,PGT,15,PALAKKAD JN,1,19:12,19:15,3.0,372,1,schedules_dict.json
+12625,TUP,17,TIRUPPUR,1,21:43,21:45,2.0,476,1,schedules_dict.json
+12625,ED,18,ERODE JN,1,22:30,22:35,5.0,527,1,schedules_dict.json
+12625,SA,19,SALEM JN,1,23:32,23:35,3.0,589,1,schedules_dict.json
+12626,SA,23,SALEM JN,1,09:42,09:45,3.0,2445,3,schedules_dict.json
+12626,ED,24,ERODE JN,1,10:50,10:55,5.0,2507,3,schedules_dict.json
+12626,TUP,25,TIRUPPUR,1,11:38,11:40,2.0,2557,3,schedules_dict.json
+12626,PGT,27,PALAKKAD JN,1,13:52,13:55,3.0,2662,3,schedules_dict.json
+12635,MPA,9,MANAPARAI,1,19:09,19:10,1.0,373,1,schedules_dict.json
+12636,MPA,4,MANAPARAI,1,08:44,08:45,1.0,124,1,schedules_dict.json
+12638,MPA,5,MANAPARAI,1,23:09,23:10,1.0,124,1,schedules_dict.json
+12643,PGT,8,PALAKKAD JN,1,21:37,21:40,3.0,357,1,schedules_dict.json
+12643,TUP,10,TIRUPPUR,1,00:03,00:05,2.0,462,2,schedules_dict.json
+12643,ED,11,ERODE JN,1,00:50,00:55,5.0,512,2,schedules_dict.json
+12643,SA,12,SALEM JN,1,01:47,01:50,3.0,575,2,schedules_dict.json
+12644,SA,20,SALEM JN,1,19:22,19:25,3.0,2437,2,schedules_dict.json
+12644,ED,21,ERODE JN,1,20:25,20:30,5.0,2500,2,schedules_dict.json
+12644,TUP,22,TIRUPPUR,1,21:13,21:15,2.0,2550,2,schedules_dict.json
+12644,PGT,24,PALAKKAD JN,1,23:42,23:45,3.0,2654,2,schedules_dict.json
+12645,PGT,4,PALAKKAD JN,1,21:37,21:40,3.0,152,1,schedules_dict.json
+12645,TUP,6,TIRUPPUR,1,00:03,00:05,2.0,256,2,schedules_dict.json
+12645,ED,7,ERODE JN,1,00:50,00:55,5.0,307,2,schedules_dict.json
+12645,SA,8,SALEM JN,1,01:47,01:50,3.0,369,2,schedules_dict.json
+12646,SA,20,SALEM JN,1,19:22,19:25,3.0,2437,2,schedules_dict.json
+12646,ED,21,ERODE JN,1,20:25,20:30,5.0,2500,2,schedules_dict.json
+12646,TUP,22,TIRUPPUR,1,21:13,21:15,2.0,2550,2,schedules_dict.json
+12646,PGT,24,PALAKKAD JN,1,23:42,23:45,3.0,2654,2,schedules_dict.json
+12647,TUP,2,TIRUPPUR,1,16:58,17:00,2.0,51,1,schedules_dict.json
+12647,ED,3,ERODE JN,1,17:45,17:50,5.0,101,1,schedules_dict.json
+12647,SA,4,SALEM JN,1,18:47,18:50,3.0,164,1,schedules_dict.json
+12648,SA,22,SALEM JN,1,03:17,03:20,3.0,2545,3,schedules_dict.json
+12648,ED,23,ERODE JN,1,04:10,04:15,5.0,2608,3,schedules_dict.json
+12648,TUP,24,TIRUPPUR,1,05:08,05:10,2.0,2658,3,schedules_dict.json
+12648,CBF,25,COIMBATORE NRTH,1,05:48,05:50,2.0,2706,3,schedules_dict.json
+12659,PGT,12,PALAKKAD JN,1,23:47,23:50,3.0,443,1,schedules_dict.json
+12659,ED,14,ERODE JN,1,02:50,02:55,5.0,598,2,schedules_dict.json
+12659,SA,15,SALEM JN,1,03:52,03:55,3.0,660,2,schedules_dict.json
+12660,SA,29,SALEM JN,1,07:07,07:10,3.0,1923,3,schedules_dict.json
+12660,ED,30,ERODE JN,1,08:15,08:20,5.0,1986,3,schedules_dict.json
+12660,PGT,32,PALAKKAD JN,1,11:37,11:40,3.0,2141,3,schedules_dict.json
+12671,SA,4,SALEM JN,1,01:47,01:50,3.0,334,2,schedules_dict.json
+12671,ED,5,ERODE JN,1,02:55,03:00,5.0,396,2,schedules_dict.json
+12671,TUP,6,TIRUPPUR,1,03:43,03:45,2.0,446,2,schedules_dict.json
+12671,CBF,7,COIMBATORE NRTH,1,04:29,04:30,1.0,494,2,schedules_dict.json
+12671,MTP,9,METUPALAIYAM,1,06:15,--,,532,2,schedules_dict.json
+12672,MTP,1,METUPALAIYAM,1,--,21:20,,0,1,schedules_dict.json
+12672,TUP,3,TIRUPPUR,1,23:08,23:10,2.0,86,1,schedules_dict.json
+12672,ED,4,ERODE JN,1,23:50,23:55,5.0,137,1,schedules_dict.json
+12672,SA,5,SALEM JN,1,00:52,00:55,3.0,199,2,schedules_dict.json
+12673,SA,4,SALEM JN,1,02:47,02:50,3.0,334,2,schedules_dict.json
+12673,ED,5,ERODE JN,1,03:45,03:50,5.0,396,2,schedules_dict.json
+12673,TUP,6,TIRUPPUR,1,04:33,04:35,2.0,446,2,schedules_dict.json
+12673,CBF,7,COIMBATORE NRTH,1,05:29,05:30,1.0,494,2,schedules_dict.json
+12674,TUP,2,TIRUPPUR,1,23:33,23:35,2.0,51,1,schedules_dict.json
+12674,ED,3,ERODE JN,1,00:15,00:20,5.0,101,2,schedules_dict.json
+12674,SA,4,SALEM JN,1,01:07,01:10,3.0,164,2,schedules_dict.json
+12675,MAP,7,MORAPPUR,1,10:09,10:10,1.0,268,1,schedules_dict.json
+12675,SA,8,SALEM JN,1,11:07,11:10,3.0,334,1,schedules_dict.json
+12675,ED,9,ERODE JN,1,12:07,12:10,3.0,396,1,schedules_dict.json
+12675,TUP,10,TIRUPPUR,1,12:53,12:55,2.0,446,1,schedules_dict.json
+12676,TUP,2,TIRUPPUR,1,15:58,16:00,2.0,51,1,schedules_dict.json
+12676,ED,3,ERODE JN,1,16:47,16:50,3.0,101,1,schedules_dict.json
+12676,SA,4,SALEM JN,1,17:42,17:45,3.0,164,1,schedules_dict.json
+12676,MAP,5,MORAPPUR,1,18:33,18:35,2.0,229,1,schedules_dict.json
+12677,SA,6,SALEM JN,1,10:02,10:05,3.0,218,1,schedules_dict.json
+12677,SGE,7,SANKARIDURG,1,10:44,10:45,1.0,260,1,schedules_dict.json
+12677,ED,8,ERODE JN,1,11:15,11:20,5.0,281,1,schedules_dict.json
+12677,TUP,9,TIRUPPUR,1,12:03,12:05,2.0,331,1,schedules_dict.json
+12677,PGT,11,PALAKKAD JN,1,14:02,14:05,3.0,436,1,schedules_dict.json
+12678,PGT,4,PALAKKAD JN,1,11:37,11:40,3.0,152,1,schedules_dict.json
+12678,TUP,6,TIRUPPUR,1,13:33,13:35,2.0,256,1,schedules_dict.json
+12678,ED,7,ERODE JN,1,14:20,14:25,5.0,307,1,schedules_dict.json
+12678,SGE,8,SANKARIDURG,1,14:49,14:50,1.0,328,1,schedules_dict.json
+12678,SA,9,SALEM JN,1,15:32,15:35,3.0,369,1,schedules_dict.json
+12679,MAP,6,MORAPPUR,1,18:14,18:15,1.0,268,1,schedules_dict.json
+12679,BQI,7,BOMMIDI,1,18:34,18:35,1.0,290,1,schedules_dict.json
+12679,SA,8,SALEM JN,1,19:12,19:15,3.0,334,1,schedules_dict.json
+12679,ED,9,ERODE JN,1,20:15,20:20,5.0,396,1,schedules_dict.json
+12679,TUP,10,TIRUPPUR,1,21:03,21:05,2.0,446,1,schedules_dict.json
+12679,CBF,11,COIMBATORE NRTH,1,21:39,21:40,1.0,494,1,schedules_dict.json
+12680,TUP,2,TIRUPPUR,1,06:58,07:00,2.0,51,1,schedules_dict.json
+12680,ED,3,ERODE JN,1,07:40,07:45,5.0,101,1,schedules_dict.json
+12680,SA,4,SALEM JN,1,08:32,08:35,3.0,164,1,schedules_dict.json
+12680,BQI,5,BOMMIDI,1,09:14,09:15,1.0,207,1,schedules_dict.json
+12680,MAP,6,MORAPPUR,1,09:33,09:35,2.0,229,1,schedules_dict.json
+12681,SA,4,SALEM JN,1,03:17,03:20,3.0,334,2,schedules_dict.json
+12681,ED,5,ERODE JN,1,04:10,04:15,5.0,396,2,schedules_dict.json
+12681,TUP,6,TIRUPPUR,1,05:08,05:10,2.0,446,2,schedules_dict.json
+12681,CBF,7,COIMBATORE NRTH,1,05:48,05:50,2.0,494,2,schedules_dict.json
+12682,TUP,2,TIRUPPUR,1,00:08,00:10,2.0,51,2,schedules_dict.json
+12682,ED,3,ERODE JN,1,00:50,00:55,5.0,101,2,schedules_dict.json
+12682,SA,4,SALEM JN,1,01:47,01:50,3.0,164,2,schedules_dict.json
+12683,PGT,5,PALAKKAD JN,1,19:32,19:35,3.0,152,1,schedules_dict.json
+12683,PTJ,6,PODANUR JN,1,20:58,21:00,2.0,200,1,schedules_dict.json
+12683,TUP,7,TIRUPPUR,1,21:38,21:40,2.0,244,1,schedules_dict.json
+12683,ED,8,ERODE JN,1,22:20,22:25,5.0,294,1,schedules_dict.json
+12683,SA,9,SALEM JN,1,23:22,23:25,3.0,356,1,schedules_dict.json
+12684,SA,5,SALEM JN,1,22:37,22:40,3.0,260,1,schedules_dict.json
+12684,ED,6,ERODE JN,1,23:37,23:40,3.0,322,1,schedules_dict.json
+12684,TUP,7,TIRUPPUR,1,00:23,00:25,2.0,372,2,schedules_dict.json
+12684,PTJ,8,PODANUR JN,1,01:44,01:45,1.0,416,2,schedules_dict.json
+12684,PGT,9,PALAKKAD JN,1,02:47,02:50,3.0,464,2,schedules_dict.json
+12685,MAP,5,MORAPPUR,1,20:09,20:10,1.0,268,1,schedules_dict.json
+12685,SA,6,SALEM JN,1,21:12,21:15,3.0,334,1,schedules_dict.json
+12685,ED,7,ERODE JN,1,22:15,22:20,5.0,396,1,schedules_dict.json
+12685,TUP,8,TIRUPPUR,1,23:03,23:05,2.0,446,1,schedules_dict.json
+12685,PTJ,9,PODANUR JN,1,23:44,23:45,1.0,490,1,schedules_dict.json
+12685,PGT,10,PALAKKAD JN,1,00:47,00:50,3.0,538,2,schedules_dict.json
+12686,PGT,12,PALAKKAD JN,1,22:37,22:40,3.0,351,1,schedules_dict.json
+12686,PTJ,13,PODANUR JN,1,23:54,23:55,1.0,400,1,schedules_dict.json
+12686,TUP,14,TIRUPPUR,1,00:33,00:35,2.0,443,2,schedules_dict.json
+12686,ED,15,ERODE JN,1,01:30,01:35,5.0,493,2,schedules_dict.json
+12686,SA,16,SALEM JN,1,02:37,02:40,3.0,556,2,schedules_dict.json
+12687,KRR,3,KARUR,1,01:43,01:45,2.0,140,2,schedules_dict.json
+12687,ED,4,ERODE JN,1,02:55,03:05,10.0,206,2,schedules_dict.json
+12687,SA,5,SALEM JN,1,04:02,04:05,3.0,268,2,schedules_dict.json
+12688,SA,26,SALEM JN,1,08:47,08:50,3.0,2811,3,schedules_dict.json
+12688,ED,27,ERODE JN,1,10:00,10:10,10.0,2873,3,schedules_dict.json
+12688,KRR,28,KARUR,1,11:13,11:15,2.0,2939,3,schedules_dict.json
+12689,MAP,6,MORAPPUR,1,22:54,22:55,1.0,268,1,schedules_dict.json
+12689,SA,7,SALEM JN,1,23:50,23:55,5.0,334,1,schedules_dict.json
+12689,NMKL,8,NAMAKKAL,1,00:49,00:50,1.0,385,2,schedules_dict.json
+12689,KRR,9,KARUR,1,01:33,01:35,2.0,419,2,schedules_dict.json
+12690,KRR,9,KARUR,1,04:28,04:30,2.0,466,2,schedules_dict.json
+12690,NMKL,10,NAMAKKAL,1,05:09,05:10,1.0,500,2,schedules_dict.json
+12690,SA,11,SALEM JN,1,06:10,06:15,5.0,551,2,schedules_dict.json
+12690,MAP,12,MORAPPUR,1,07:14,07:15,1.0,617,2,schedules_dict.json
+12695,SA,6,SALEM JN,1,20:07,20:10,3.0,334,1,schedules_dict.json
+12695,ED,7,ERODE JN,1,21:05,21:10,5.0,396,1,schedules_dict.json
+12695,TUP,8,TIRUPPUR,1,21:53,21:55,2.0,446,1,schedules_dict.json
+12695,PGT,10,PALAKKAD JN,1,00:27,00:30,3.0,551,2,schedules_dict.json
+12696,PGT,12,PALAKKAD JN,1,00:37,00:40,3.0,372,2,schedules_dict.json
+12696,TUP,14,TIRUPPUR,1,02:48,02:50,2.0,476,2,schedules_dict.json
+12696,ED,15,ERODE JN,1,03:40,03:45,5.0,527,2,schedules_dict.json
+12696,SA,16,SALEM JN,1,04:37,04:40,3.0,589,2,schedules_dict.json
+12697,SA,4,SALEM JN,1,19:47,19:50,3.0,334,1,schedules_dict.json
+12697,ED,5,ERODE JN,1,20:47,20:50,3.0,396,1,schedules_dict.json
+12697,PTJ,6,PODANUR JN,1,22:24,22:25,1.0,490,1,schedules_dict.json
+12697,PGT,7,PALAKKAD JN,1,23:17,23:20,3.0,538,1,schedules_dict.json
+12698,PGT,7,PALAKKAD JN,1,01:17,01:20,3.0,357,2,schedules_dict.json
+12698,PTJ,8,PODANUR JN,1,02:44,02:45,1.0,406,2,schedules_dict.json
+12698,ED,9,ERODE JN,1,04:00,04:05,5.0,499,2,schedules_dict.json
+12698,SA,10,SALEM JN,1,04:57,05:00,3.0,562,2,schedules_dict.json
+12777,SA,13,SALEM JN,1,19:47,19:50,3.0,740,1,schedules_dict.json
+12777,ED,14,ERODE JN,1,20:47,20:50,3.0,803,1,schedules_dict.json
+12777,TUP,15,TIRUPPUR,1,21:33,21:35,2.0,853,1,schedules_dict.json
+12777,PTJ,16,PODANUR JN,1,22:24,22:25,1.0,896,1,schedules_dict.json
+12777,PGT,17,PALAKKAD JN,1,23:17,23:20,3.0,945,1,schedules_dict.json
+12778,PGT,8,PALAKKAD JN,1,19:32,19:35,3.0,365,1,schedules_dict.json
+12778,PTJ,9,PODANUR JN,1,20:58,21:00,2.0,414,1,schedules_dict.json
+12778,TUP,10,TIRUPPUR,1,21:38,21:40,2.0,457,1,schedules_dict.json
+12778,ED,11,ERODE JN,1,22:20,22:25,5.0,507,1,schedules_dict.json
+12778,SA,12,SALEM JN,1,23:22,23:25,3.0,570,1,schedules_dict.json
+12789,SA,13,SALEM JN,1,22:12,22:15,3.0,963,1,schedules_dict.json
+12789,ED,14,ERODE JN,1,23:15,23:20,5.0,1026,1,schedules_dict.json
+12789,TUP,15,TIRUPPUR,1,00:03,00:05,2.0,1076,2,schedules_dict.json
+12789,PGT,17,PALAKKAD JN,1,02:32,02:35,3.0,1181,2,schedules_dict.json
+12790,PGT,11,PALAKKAD JN,1,02:17,02:20,3.0,351,2,schedules_dict.json
+12790,TUP,13,TIRUPPUR,1,04:43,04:45,2.0,456,2,schedules_dict.json
+12790,ED,14,ERODE JN,1,05:35,05:40,5.0,506,2,schedules_dict.json
+12790,SA,15,SALEM JN,1,06:32,06:35,3.0,569,2,schedules_dict.json
+12969,TUP,2,TIRUPPUR,1,10:08,10:10,2.0,51,1,schedules_dict.json
+12969,ED,3,ERODE JN,1,10:50,10:55,5.0,101,1,schedules_dict.json
+12969,SA,4,SALEM JN,1,11:47,11:50,3.0,164,1,schedules_dict.json
+12970,SA,32,SALEM JN,1,13:37,13:40,3.0,2516,3,schedules_dict.json
+12970,ED,33,ERODE JN,1,14:40,14:45,5.0,2578,3,schedules_dict.json
+12970,TUP,34,TIRUPPUR,1,15:28,15:30,2.0,2628,3,schedules_dict.json
+13351,SLY,62,SAMALPATTI,1,04:04,04:05,1.0,2020,3,schedules_dict.json
+13351,BQI,63,BOMMIDI,1,04:39,04:40,1.0,2067,3,schedules_dict.json
+13351,SA,64,SALEM JN,1,05:22,05:25,3.0,2110,3,schedules_dict.json
+13351,ED,65,ERODE JN,1,06:40,06:45,5.0,2172,3,schedules_dict.json
+13351,TUP,66,TIRUPPUR,1,07:28,07:30,2.0,2223,3,schedules_dict.json
+13351,PGT,68,PALAKKAD JN,1,10:00,10:05,5.0,2327,3,schedules_dict.json
+13352,PGT,10,PALAKKAD JN,1,10:30,10:35,5.0,208,1,schedules_dict.json
+13352,TUP,12,TIRUPPUR,1,13:08,13:10,2.0,313,1,schedules_dict.json
+13352,ED,13,ERODE JN,1,13:55,14:00,5.0,363,1,schedules_dict.json
+13352,SA,14,SALEM JN,1,14:57,15:00,3.0,426,1,schedules_dict.json
+13352,BQI,15,BOMMIDI,1,15:34,15:35,1.0,469,1,schedules_dict.json
+13352,SLY,16,SAMALPATTI,1,16:14,16:15,1.0,515,1,schedules_dict.json
+15905,PGT,10,PALAKKAD JN,1,02:37,02:40,3.0,458,2,schedules_dict.json
+15905,TUP,12,TIRUPPUR,1,05:03,05:05,2.0,563,2,schedules_dict.json
+15905,ED,13,ERODE JN,1,05:55,06:00,5.0,613,2,schedules_dict.json
+15905,SA,14,SALEM JN,1,06:52,06:55,3.0,676,2,schedules_dict.json
+15906,SA,46,SALEM JN,1,07:52,07:55,3.0,3513,4,schedules_dict.json
+15906,ED,47,ERODE JN,1,08:50,08:55,5.0,3576,4,schedules_dict.json
+15906,TUP,48,TIRUPPUR,1,09:43,09:45,2.0,3626,4,schedules_dict.json
+15906,PGT,50,PALAKKAD JN,1,11:47,11:50,3.0,3731,4,schedules_dict.json
+16127,MPA,12,MANAPARAI,1,14:34,14:35,1.0,373,1,schedules_dict.json
+16128,MPA,28,MANAPARAI,1,14:19,14:20,1.0,727,2,schedules_dict.json
+16159,KLT,12,KULITALAI,1,05:34,05:35,1.0,373,2,schedules_dict.json
+16159,KRR,13,KARUR,1,06:18,06:20,2.0,412,2,schedules_dict.json
+16159,PGR,14,PUGALUR,1,06:39,06:40,1.0,427,2,schedules_dict.json
+16159,KMD,15,KODUMUDI,1,06:59,07:00,1.0,439,2,schedules_dict.json
+16159,ED,16,ERODE JN,1,07:55,08:00,5.0,478,2,schedules_dict.json
+16159,UKL,17,UTTUKULI,1,08:34,08:35,1.0,514,2,schedules_dict.json
+16159,TUP,18,TIRUPPUR,1,08:48,08:50,2.0,528,2,schedules_dict.json
+16159,PLMD,19,PILAMEDU,1,09:34,09:35,1.0,569,2,schedules_dict.json
+16159,CBF,20,COIMBATORE NRTH,1,09:44,09:45,1.0,575,2,schedules_dict.json
+16159,PTJ,22,PODANUR JN,1,10:14,10:15,1.0,584,2,schedules_dict.json
+16159,PGT,23,PALAKKAD JN,1,11:30,11:35,5.0,633,2,schedules_dict.json
+16160,PGT,27,PALAKKAD JN,1,13:55,14:00,5.0,351,1,schedules_dict.json
+16160,PTJ,28,PODANUR JN,1,15:29,15:30,1.0,400,1,schedules_dict.json
+16160,CBF,30,COIMBATORE NRTH,1,15:54,15:55,1.0,408,1,schedules_dict.json
+16160,PLMD,31,PILAMEDU,1,16:04,16:05,1.0,415,1,schedules_dict.json
+16160,TUP,32,TIRUPPUR,1,16:33,16:35,2.0,456,1,schedules_dict.json
+16160,UKL,33,UTTUKULI,1,16:54,16:55,1.0,470,1,schedules_dict.json
+16160,ED,34,ERODE JN,1,17:55,18:00,5.0,506,1,schedules_dict.json
+16160,KMD,35,KODUMUDI,1,18:34,18:35,1.0,545,1,schedules_dict.json
+16160,PGR,36,PUGALUR,1,18:49,18:50,1.0,557,1,schedules_dict.json
+16160,KRR,37,KARUR,1,19:53,19:55,2.0,572,1,schedules_dict.json
+16160,MMH,38,MAHADANAPURAM,1,20:22,20:23,1.0,597,1,schedules_dict.json
+16160,KLT,39,KULITALAI,1,20:39,20:40,1.0,610,1,schedules_dict.json
+16187,KLT,10,KULITALAI,1,20:49,20:50,1.0,183,1,schedules_dict.json
+16187,KRR,11,KARUR,1,21:33,21:35,2.0,222,1,schedules_dict.json
+16187,PGR,12,PUGALUR,1,21:54,21:55,1.0,237,1,schedules_dict.json
+16187,ED,13,ERODE JN,1,22:55,23:00,5.0,287,1,schedules_dict.json
+16187,UKL,14,UTTUKULI,1,23:44,23:45,1.0,324,1,schedules_dict.json
+16187,TUP,15,TIRUPPUR,1,00:08,00:10,2.0,337,2,schedules_dict.json
+16187,PGT,17,PALAKKAD JN,1,03:07,03:10,3.0,442,2,schedules_dict.json
+16188,PGT,9,PALAKKAD JN,1,01:37,01:40,3.0,152,2,schedules_dict.json
+16188,TUP,11,TIRUPPUR,1,03:58,04:00,2.0,256,2,schedules_dict.json
+16188,ED,12,ERODE JN,1,04:50,04:55,5.0,307,2,schedules_dict.json
+16188,PGR,13,PUGALUR,1,05:54,05:55,1.0,357,2,schedules_dict.json
+16188,KRR,14,KARUR,1,06:18,06:20,2.0,372,2,schedules_dict.json
+16188,KLT,15,KULITALAI,1,06:54,06:55,1.0,411,2,schedules_dict.json
+16231,KLT,10,KULITALAI,1,21:19,21:20,1.0,158,1,schedules_dict.json
+16231,KRR,11,KARUR,1,21:58,22:00,2.0,196,1,schedules_dict.json
+16231,ED,12,ERODE JN,1,23:20,23:30,10.0,262,1,schedules_dict.json
+16231,SA,13,SALEM JN,1,00:17,00:20,3.0,324,2,schedules_dict.json
+16232,SA,10,SALEM JN,1,23:42,23:45,3.0,357,1,schedules_dict.json
+16232,ED,11,ERODE JN,1,00:50,01:00,10.0,419,2,schedules_dict.json
+16232,KRR,12,KARUR,1,01:58,02:00,2.0,485,2,schedules_dict.json
+16235,KRR,12,KARUR,1,22:33,22:35,2.0,299,1,schedules_dict.json
+16235,PGR,13,PUGALUR,1,22:49,22:50,1.0,314,1,schedules_dict.json
+16235,ED,14,ERODE JN,1,00:00,00:10,10.0,365,2,schedules_dict.json
+16235,SA,15,SALEM JN,1,01:07,01:10,3.0,427,2,schedules_dict.json
+16236,SA,14,SALEM JN,1,02:02,02:05,3.0,357,2,schedules_dict.json
+16236,ED,15,ERODE JN,1,03:25,03:35,10.0,419,2,schedules_dict.json
+16236,PGR,16,PUGALUR,1,04:14,04:15,1.0,470,2,schedules_dict.json
+16236,KRR,17,KARUR,1,04:58,05:00,2.0,485,2,schedules_dict.json
+16315,SA,12,SALEM JN,1,21:17,21:20,3.0,407,1,schedules_dict.json
+16315,ED,13,ERODE JN,1,22:25,22:30,5.0,470,1,schedules_dict.json
+16315,TUP,14,TIRUPPUR,1,23:13,23:15,2.0,520,1,schedules_dict.json
+16315,PGT,16,PALAKKAD JN,1,01:30,01:35,5.0,625,2,schedules_dict.json
+16316,PGT,11,PALAKKAD JN,1,23:22,23:25,3.0,351,1,schedules_dict.json
+16316,TUP,13,TIRUPPUR,1,01:38,01:40,2.0,456,2,schedules_dict.json
+16316,ED,14,ERODE JN,1,02:30,02:35,5.0,506,2,schedules_dict.json
+16316,SA,15,SALEM JN,1,03:32,03:35,3.0,568,2,schedules_dict.json
+16317,PGT,14,PALAKKAD JN,1,23:47,23:50,3.0,458,1,schedules_dict.json
+16317,ED,16,ERODE JN,1,03:00,03:05,5.0,613,2,schedules_dict.json
+16317,SA,17,SALEM JN,1,04:02,04:05,3.0,676,2,schedules_dict.json
+16318,SA,51,SALEM JN,1,08:07,08:10,3.0,3115,4,schedules_dict.json
+16318,ED,52,ERODE JN,1,09:15,09:20,5.0,3178,4,schedules_dict.json
+16318,TUP,53,TIRUPPUR,1,10:08,10:10,2.0,3228,4,schedules_dict.json
+16318,PGT,55,PALAKKAD JN,1,12:27,12:30,3.0,3332,4,schedules_dict.json
+16319,PGT,7,PALAKKAD JN,1,00:57,01:00,3.0,365,2,schedules_dict.json
+16319,ED,9,ERODE JN,1,04:17,04:20,3.0,520,2,schedules_dict.json
+16319,SA,10,SALEM JN,1,05:07,05:10,3.0,583,2,schedules_dict.json
+16320,SA,5,SALEM JN,1,22:38,22:40,2.0,260,1,schedules_dict.json
+16320,ED,6,ERODE JN,1,23:37,23:40,3.0,322,1,schedules_dict.json
+16320,PGT,8,PALAKKAD JN,1,02:12,02:15,3.0,477,2,schedules_dict.json
+16331,SA,24,SALEM JN,1,19:47,19:50,3.0,1367,2,schedules_dict.json
+16331,ED,25,ERODE JN,1,20:47,20:50,3.0,1430,2,schedules_dict.json
+16331,TUP,26,TIRUPPUR,1,21:33,21:35,2.0,1480,2,schedules_dict.json
+16331,PTJ,28,PODANUR JN,1,22:54,22:55,1.0,1536,2,schedules_dict.json
+16331,PGT,29,PALAKKAD JN,1,23:55,23:58,3.0,1585,2,schedules_dict.json
+16332,PGT,13,PALAKKAD JN,1,11:12,11:15,3.0,357,1,schedules_dict.json
+16332,PTJ,14,PODANUR JN,1,13:04,13:05,1.0,406,1,schedules_dict.json
+16332,TUP,16,TIRUPPUR,1,14:08,14:10,2.0,462,1,schedules_dict.json
+16332,ED,17,ERODE JN,1,15:00,15:05,5.0,512,1,schedules_dict.json
+16332,SA,18,SALEM JN,1,16:07,16:10,3.0,575,1,schedules_dict.json
+16339,SA,26,SALEM JN,1,22:40,22:45,5.0,1428,2,schedules_dict.json
+16339,KRR,27,KARUR,1,00:48,00:50,2.0,1514,3,schedules_dict.json
+16340,KRR,10,KARUR,1,13:43,13:45,2.0,370,1,schedules_dict.json
+16340,NMKL,11,NAMAKKAL,1,14:39,14:40,1.0,404,1,schedules_dict.json
+16340,SA,12,SALEM JN,1,15:45,15:50,5.0,455,1,schedules_dict.json
+16343,PGT,15,PALAKKAD JN,1,03:40,04:00,20.0,372,2,schedules_dict.json
+16343,KLGD,17,KOLLENGODE,1,04:38,04:39,1.0,394,2,schedules_dict.json
+16343,POY,18,POLLACHI JN,1,05:37,05:40,3.0,429,2,schedules_dict.json
+16343,UDT,19,UDUMALAIPPETTAI,1,06:06,06:07,1.0,459,2,schedules_dict.json
+16344,UDT,5,UDUMALAIPPETTAI,1,18:30,18:32,2.0,158,1,schedules_dict.json
+16344,POY,6,POLLACHI JN,1,19:02,19:05,3.0,188,1,schedules_dict.json
+16344,KLGD,7,KOLLENGODE,1,19:29,19:30,1.0,223,1,schedules_dict.json
+16344,PGT,9,PALAKKAD JN,1,20:30,21:00,30.0,246,1,schedules_dict.json
+16353,SA,17,SALEM JN,1,08:30,08:35,5.0,944,2,schedules_dict.json
+16353,NMKL,18,NAMAKKAL,1,09:39,09:40,1.0,996,2,schedules_dict.json
+16353,KRR,19,KARUR,1,10:18,10:20,2.0,1030,2,schedules_dict.json
+16354,KRR,10,KARUR,1,16:58,17:00,2.0,466,1,schedules_dict.json
+16354,NMKL,11,NAMAKKAL,1,17:39,17:40,1.0,500,1,schedules_dict.json
+16354,SA,12,SALEM JN,1,18:55,19:00,5.0,551,1,schedules_dict.json
+16381,BQI,23,BOMMIDI,1,20:13,20:15,2.0,1226,2,schedules_dict.json
+16381,SA,24,SALEM JN,1,21:02,21:05,3.0,1270,2,schedules_dict.json
+16381,ED,25,ERODE JN,1,22:00,22:05,5.0,1332,2,schedules_dict.json
+16381,TUP,26,TIRUPPUR,1,22:48,22:50,2.0,1382,2,schedules_dict.json
+16381,PGT,28,PALAKKAD JN,1,01:15,01:20,5.0,1487,3,schedules_dict.json
+16382,PGT,28,PALAKKAD JN,1,18:27,18:30,3.0,458,1,schedules_dict.json
+16382,TUP,30,TIRUPPUR,1,20:48,20:50,2.0,563,1,schedules_dict.json
+16382,ED,31,ERODE JN,1,21:40,21:45,5.0,613,1,schedules_dict.json
+16382,SA,32,SALEM JN,1,22:47,22:50,3.0,676,1,schedules_dict.json
+16382,BQI,33,BOMMIDI,1,23:29,23:30,1.0,719,1,schedules_dict.json
+16525,PGT,33,PALAKKAD JN,1,21:17,21:20,3.0,458,1,schedules_dict.json
+16525,TUP,35,TIRUPPUR,1,23:43,23:45,2.0,563,1,schedules_dict.json
+16525,ED,36,ERODE JN,1,00:25,00:30,5.0,613,2,schedules_dict.json
+16525,SA,37,SALEM JN,1,01:27,01:30,3.0,676,2,schedules_dict.json
+16526,SA,9,SALEM JN,1,00:22,00:25,3.0,269,2,schedules_dict.json
+16526,ED,10,ERODE JN,1,01:27,01:30,3.0,331,2,schedules_dict.json
+16526,PGT,12,PALAKKAD JN,1,04:15,04:20,5.0,487,2,schedules_dict.json
+16527,SA,6,SALEM JN,1,00:32,00:35,3.0,225,2,schedules_dict.json
+16527,ED,7,ERODE JN,1,01:35,01:40,5.0,288,2,schedules_dict.json
+16527,TUP,8,TIRUPPUR,1,02:23,02:25,2.0,338,2,schedules_dict.json
+16527,PGT,10,PALAKKAD JN,1,04:50,04:55,5.0,443,2,schedules_dict.json
+16528,PGT,9,PALAKKAD JN,1,21:57,22:00,3.0,220,1,schedules_dict.json
+16528,TUP,11,TIRUPPUR,1,23:53,23:55,2.0,325,1,schedules_dict.json
+16528,ED,12,ERODE JN,1,00:40,00:45,5.0,375,2,schedules_dict.json
+16528,SA,13,SALEM JN,1,01:37,01:40,3.0,438,2,schedules_dict.json
+16565,SA,6,SALEM JN,1,05:12,05:15,3.0,276,2,schedules_dict.json
+16565,ED,7,ERODE JN,1,06:25,06:30,5.0,339,2,schedules_dict.json
+16565,TUP,8,TIRUPPUR,1,07:13,07:15,2.0,389,2,schedules_dict.json
+16565,PGT,10,PALAKKAD JN,1,09:32,09:35,3.0,494,2,schedules_dict.json
+16566,PGT,11,PALAKKAD JN,1,02:17,02:20,3.0,351,2,schedules_dict.json
+16566,TUP,13,TIRUPPUR,1,04:43,04:45,2.0,456,2,schedules_dict.json
+16566,ED,14,ERODE JN,1,05:35,05:40,5.0,506,2,schedules_dict.json
+16566,SA,15,SALEM JN,1,06:32,06:35,3.0,569,2,schedules_dict.json
+16573,SA,5,SALEM JN,1,01:15,01:20,5.0,225,2,schedules_dict.json
+16574,SA,5,SALEM JN,1,03:00,03:05,5.0,232,2,schedules_dict.json
+16613,SA,30,SALEM JN,1,16:57,17:00,3.0,2074,2,schedules_dict.json
+16613,ED,31,ERODE JN,1,17:55,18:00,5.0,2137,2,schedules_dict.json
+16613,TUP,32,TIRUPPUR,1,18:43,18:45,2.0,2187,2,schedules_dict.json
+16614,TUP,2,TIRUPPUR,1,00:58,01:00,2.0,51,1,schedules_dict.json
+16614,ED,3,ERODE JN,1,01:40,01:45,5.0,101,1,schedules_dict.json
+16614,SA,4,SALEM JN,1,02:37,02:40,3.0,164,1,schedules_dict.json
+16615,KRR,6,KARUR,1,00:08,00:10,2.0,169,2,schedules_dict.json
+16615,ED,7,ERODE JN,1,02:20,02:25,5.0,235,2,schedules_dict.json
+16615,TUP,8,TIRUPPUR,1,03:08,03:10,2.0,285,2,schedules_dict.json
+16615,CBF,9,COIMBATORE NRTH,1,03:59,04:00,1.0,333,2,schedules_dict.json
+16616,TUP,2,TIRUPPUR,1,01:08,01:10,2.0,51,1,schedules_dict.json
+16616,ED,3,ERODE JN,1,01:50,01:55,5.0,101,1,schedules_dict.json
+16616,KRR,4,KARUR,1,02:58,03:00,2.0,166,1,schedules_dict.json
+16617,KRR,9,KARUR,1,02:28,02:30,2.0,340,2,schedules_dict.json
+16617,ED,10,ERODE JN,1,04:10,04:15,5.0,406,2,schedules_dict.json
+16617,TUP,11,TIRUPPUR,1,05:08,05:10,2.0,456,2,schedules_dict.json
+16617,CBF,12,COIMBATORE NRTH,1,05:49,05:50,1.0,503,2,schedules_dict.json
+16618,TUP,2,TIRUPPUR,1,20:23,20:25,2.0,51,1,schedules_dict.json
+16618,ED,3,ERODE JN,1,21:20,21:25,5.0,101,1,schedules_dict.json
+16618,KRR,4,KARUR,1,22:33,22:35,2.0,166,1,schedules_dict.json
+16733,KRR,7,KARUR,1,03:33,03:35,2.0,301,2,schedules_dict.json
+16733,NMKL,8,NAMAKKAL,1,04:29,04:30,1.0,335,2,schedules_dict.json
+16733,SA,9,SALEM JN,1,05:55,06:00,5.0,387,2,schedules_dict.json
+16734,SA,37,SALEM JN,1,11:25,11:30,5.0,2768,3,schedules_dict.json
+16734,NMKL,38,NAMAKKAL,1,12:24,12:25,1.0,2820,3,schedules_dict.json
+16734,KRR,39,KARUR,1,13:08,13:10,2.0,2854,3,schedules_dict.json
+16787,KRR,10,KARUR,1,00:38,00:40,2.0,393,2,schedules_dict.json
+16787,ED,11,ERODE JN,1,02:50,03:05,15.0,458,2,schedules_dict.json
+16787,SA,12,SALEM JN,1,04:02,04:05,3.0,521,2,schedules_dict.json
+16788,SA,51,SALEM JN,1,08:07,08:10,3.0,3115,4,schedules_dict.json
+16788,ED,52,ERODE JN,1,09:30,09:40,10.0,3178,4,schedules_dict.json
+16788,KRR,53,KARUR,1,10:43,10:45,2.0,3243,4,schedules_dict.json
+16791,PGT,31,PALAKKAD JN,1,12:00,--,,480,2,schedules_dict.json
+16792,PGT,1,PALAKKAD JN,1,--,16:05,,0,1,schedules_dict.json
+16855,SXT,6,SALEM TOWN,1,20:54,20:55,1.0,225,1,schedules_dict.json
+16855,SA,7,SALEM JN,1,22:05,22:15,10.0,232,1,schedules_dict.json
+16855,ED,8,ERODE JN,1,23:15,23:20,5.0,295,1,schedules_dict.json
+16855,TUP,9,TIRUPPUR,1,00:03,00:05,2.0,345,2,schedules_dict.json
+16855,PTJ,11,PODANUR JN,1,01:24,01:25,1.0,401,2,schedules_dict.json
+16855,PGT,12,PALAKKAD JN,1,02:32,02:35,3.0,450,2,schedules_dict.json
+16856,PGT,12,PALAKKAD JN,1,22:57,23:00,3.0,351,1,schedules_dict.json
+16856,PTJ,13,PODANUR JN,1,00:18,00:20,2.0,400,2,schedules_dict.json
+16856,TUP,15,TIRUPPUR,1,01:18,01:20,2.0,456,2,schedules_dict.json
+16856,ED,16,ERODE JN,1,02:15,02:20,5.0,506,2,schedules_dict.json
+16856,SA,17,SALEM JN,1,03:50,04:00,10.0,569,2,schedules_dict.json
+16856,SXT,18,SALEM TOWN,1,04:09,04:10,1.0,575,2,schedules_dict.json
+16857,KRR,7,KARUR,1,22:13,22:15,2.0,291,1,schedules_dict.json
+16857,ED,8,ERODE JN,1,23:40,23:45,5.0,357,1,schedules_dict.json
+16857,TUP,9,TIRUPPUR,1,00:28,00:30,2.0,407,2,schedules_dict.json
+16857,PGT,11,PALAKKAD JN,1,03:22,03:25,3.0,512,2,schedules_dict.json
+16858,PGT,9,PALAKKAD JN,1,22:57,23:00,3.0,351,1,schedules_dict.json
+16858,TUP,11,TIRUPPUR,1,01:18,01:20,2.0,456,2,schedules_dict.json
+16858,ED,12,ERODE JN,1,02:15,02:20,5.0,506,2,schedules_dict.json
+16858,KRR,13,KARUR,1,03:23,03:25,2.0,572,2,schedules_dict.json
+17229,PGT,16,PALAKKAD JN,1,15:07,15:10,3.0,372,1,schedules_dict.json
+17229,TUP,18,TIRUPPUR,1,17:23,17:25,2.0,476,1,schedules_dict.json
+17229,ED,19,ERODE JN,1,18:10,18:15,5.0,527,1,schedules_dict.json
+17229,SA,20,SALEM JN,1,19:12,19:15,3.0,589,1,schedules_dict.json
+17229,MAP,21,MORAPPUR,1,20:04,20:05,1.0,655,1,schedules_dict.json
+17230,MAP,22,MORAPPUR,1,03:54,03:55,1.0,904,2,schedules_dict.json
+17230,SA,23,SALEM JN,1,04:52,04:55,3.0,969,2,schedules_dict.json
+17230,ED,24,ERODE JN,1,06:10,06:15,5.0,1032,2,schedules_dict.json
+17230,TUP,25,TIRUPPUR,1,06:58,07:00,2.0,1082,2,schedules_dict.json
+17230,PGT,27,PALAKKAD JN,1,09:17,09:20,3.0,1187,2,schedules_dict.json
+17235,SA,5,SALEM JN,1,22:15,22:20,5.0,209,1,schedules_dict.json
+17235,RASP,6,RASIPURAM,1,22:44,22:45,1.0,235,1,schedules_dict.json
+17235,NMKL,7,NAMAKKAL,1,23:14,23:15,1.0,261,1,schedules_dict.json
+17235,KRR,8,KARUR,1,23:53,23:55,2.0,294,1,schedules_dict.json
+17236,KRR,9,KARUR,1,02:13,02:15,2.0,370,2,schedules_dict.json
+17236,NMKL,10,NAMAKKAL,1,02:54,02:55,1.0,404,2,schedules_dict.json
+17236,SA,11,SALEM JN,1,03:50,03:55,5.0,455,2,schedules_dict.json
+17315,SA,20,SALEM JN,1,04:02,04:05,3.0,976,2,schedules_dict.json
+17315,ED,21,ERODE JN,1,05:20,05:30,10.0,1038,2,schedules_dict.json
+17315,KRR,22,KARUR,1,06:28,06:30,2.0,1104,2,schedules_dict.json
+17316,KRR,6,KARUR,1,04:23,04:25,2.0,214,2,schedules_dict.json
+17316,ED,7,ERODE JN,1,06:25,06:35,10.0,279,2,schedules_dict.json
+17316,SA,8,SALEM JN,1,07:22,07:25,3.0,342,2,schedules_dict.json
+17615,SA,16,SALEM JN,1,22:27,22:30,3.0,930,1,schedules_dict.json
+17615,ED,17,ERODE JN,1,23:55,00:05,-1430.0,992,2,schedules_dict.json
+17615,KRR,18,KARUR,1,00:58,01:00,2.0,1057,2,schedules_dict.json
+17616,KRR,4,KARUR,1,16:58,17:00,2.0,236,1,schedules_dict.json
+17616,ED,5,ERODE JN,1,18:50,19:00,10.0,302,1,schedules_dict.json
+17616,SA,6,SALEM JN,1,19:52,19:55,3.0,364,1,schedules_dict.json
+18189,SA,41,SALEM JN,1,18:42,18:45,3.0,1942,2,schedules_dict.json
+18189,ED,42,ERODE JN,1,19:50,19:55,5.0,2004,2,schedules_dict.json
+18189,TUP,43,TIRUPPUR,1,20:38,20:40,2.0,2054,2,schedules_dict.json
+18189,PTJ,44,PODANUR JN,1,21:34,21:35,1.0,2098,2,schedules_dict.json
+18189,PGT,45,PALAKKAD JN,1,22:37,22:40,3.0,2146,2,schedules_dict.json
+18190,PGT,4,PALAKKAD JN,1,10:05,10:10,5.0,152,1,schedules_dict.json
+18190,PTJ,5,PODANUR JN,1,12:00,12:02,2.0,200,1,schedules_dict.json
+18190,TUP,6,TIRUPPUR,1,12:53,12:55,2.0,244,1,schedules_dict.json
+18190,ED,7,ERODE JN,1,13:40,13:45,5.0,294,1,schedules_dict.json
+18190,SA,8,SALEM JN,1,14:47,14:50,3.0,356,1,schedules_dict.json
+18567,SA,17,SALEM JN,1,00:37,00:40,3.0,1063,2,schedules_dict.json
+18567,ED,18,ERODE JN,1,01:47,01:50,3.0,1125,2,schedules_dict.json
+18567,TUP,19,TIRUPPUR,1,02:33,02:35,2.0,1175,2,schedules_dict.json
+18567,PGT,21,PALAKKAD JN,1,06:05,06:15,10.0,1280,2,schedules_dict.json
+18568,PGT,13,PALAKKAD JN,1,01:57,02:00,3.0,307,2,schedules_dict.json
+18568,TUP,15,TIRUPPUR,1,04:13,04:15,2.0,412,2,schedules_dict.json
+18568,ED,16,ERODE JN,1,05:10,05:15,5.0,462,2,schedules_dict.json
+18568,SA,17,SALEM JN,1,06:12,06:15,3.0,525,2,schedules_dict.json
+19567,KRR,7,KARUR,1,04:58,05:00,2.0,299,2,schedules_dict.json
+19567,ED,8,ERODE JN,1,06:25,06:35,10.0,365,2,schedules_dict.json
+19567,SA,9,SALEM JN,1,07:22,07:25,3.0,427,2,schedules_dict.json
+19568,SA,32,SALEM JN,1,16:57,17:00,3.0,2309,2,schedules_dict.json
+19568,ED,33,ERODE JN,1,18:10,18:20,10.0,2371,2,schedules_dict.json
+19568,KRR,34,KARUR,1,19:58,20:00,2.0,2437,2,schedules_dict.json
+20601,SA,3,SALEM JN,1,03:00,03:05,5.0,334,2,schedules_dict.json
+20601,KRR,4,KARUR,1,04:38,04:40,2.0,419,2,schedules_dict.json
+20602,KRR,3,KARUR,1,00:53,00:55,2.0,140,2,schedules_dict.json
+20602,SA,4,SALEM JN,1,02:15,02:20,5.0,226,2,schedules_dict.json
+22153,ETP,9,ETTAPUR ROAD,1,04:59,05:00,1.0,312,2,schedules_dict.json
+22153,APN,11,AYODHYAPATTANAM,1,05:29,05:30,1.0,338,2,schedules_dict.json
+22153,SXT,12,SALEM TOWN,1,05:39,05:40,1.0,346,2,schedules_dict.json
+22153,SA,13,SALEM JN,1,06:10,--,,353,2,schedules_dict.json
+22154,SA,1,SALEM JN,1,--,21:30,,0,1,schedules_dict.json
+22154,SXT,2,SALEM TOWN,1,21:39,21:40,1.0,7,1,schedules_dict.json
+22154,APN,3,AYODHYAPATTANAM,1,21:51,21:52,1.0,15,1,schedules_dict.json
+22154,ETP,5,ETTAPUR ROAD,1,22:19,22:20,1.0,41,1,schedules_dict.json
+22207,SA,3,SALEM JN,1,20:33,20:35,2.0,334,1,schedules_dict.json
+22207,ED,4,ERODE JN,1,21:32,21:35,3.0,396,1,schedules_dict.json
+22207,PGT,6,PALAKKAD JN,1,00:07,00:10,3.0,551,2,schedules_dict.json
+22208,PGT,6,PALAKKAD JN,1,01:17,01:20,3.0,357,2,schedules_dict.json
+22208,ED,8,ERODE JN,1,04:17,04:20,3.0,512,2,schedules_dict.json
+22208,SA,9,SALEM JN,1,05:07,05:10,3.0,575,2,schedules_dict.json
+22475,PGT,36,PALAKKAD JN,1,12:37,12:40,3.0,3035,3,schedules_dict.json
+22476,PGT,2,PALAKKAD JN,1,16:00,16:10,10.0,55,1,schedules_dict.json
+22497,SA,34,SALEM JN,1,18:50,18:55,5.0,2962,3,schedules_dict.json
+22497,NMKL,35,NAMAKKAL,1,19:44,19:45,1.0,3014,3,schedules_dict.json
+22497,KRR,36,KARUR,1,20:23,20:25,2.0,3048,3,schedules_dict.json
+22498,KRR,2,KARUR,1,05:48,05:50,2.0,76,1,schedules_dict.json
+22498,NMKL,3,NAMAKKAL,1,06:14,06:15,1.0,110,1,schedules_dict.json
+22498,SA,4,SALEM JN,1,07:15,07:20,5.0,161,1,schedules_dict.json
+22609,PGT,13,PALAKKAD JN,1,16:42,16:45,3.0,351,1,schedules_dict.json
+22610,PGT,2,PALAKKAD JN,1,07:02,07:05,3.0,55,1,schedules_dict.json
+22615,SA,6,SALEM JN,1,19:37,19:40,3.0,309,1,schedules_dict.json
+22615,ED,7,ERODE JN,1,20:37,20:40,3.0,371,1,schedules_dict.json
+22615,TUP,8,TIRUPPUR,1,21:23,21:25,2.0,421,1,schedules_dict.json
+22615,CBF,9,COIMBATORE NRTH,1,22:19,22:20,1.0,469,1,schedules_dict.json
+22616,TUP,2,TIRUPPUR,1,06:43,06:45,2.0,51,1,schedules_dict.json
+22616,ED,3,ERODE JN,1,07:25,07:30,5.0,101,1,schedules_dict.json
+22616,SA,4,SALEM JN,1,08:22,08:25,3.0,164,1,schedules_dict.json
+22619,SA,18,SALEM JN,1,12:47,12:50,3.0,1786,2,schedules_dict.json
+22619,ED,19,ERODE JN,1,13:55,14:00,5.0,1849,2,schedules_dict.json
+22619,TUP,20,TIRUPPUR,1,14:43,14:45,2.0,1899,2,schedules_dict.json
+22619,PGT,22,PALAKKAD JN,1,16:55,17:00,5.0,2003,2,schedules_dict.json
+22620,PGT,10,PALAKKAD JN,1,11:12,11:15,3.0,501,1,schedules_dict.json
+22620,TUP,12,TIRUPPUR,1,14:08,14:10,2.0,606,1,schedules_dict.json
+22620,ED,13,ERODE JN,1,15:00,15:05,5.0,656,1,schedules_dict.json
+22620,SA,14,SALEM JN,1,16:07,16:10,3.0,719,1,schedules_dict.json
+22627,MPA,2,MANAPARAI,1,07:44,07:45,1.0,37,1,schedules_dict.json
+22628,MPA,7,MANAPARAI,1,18:54,18:55,1.0,425,1,schedules_dict.json
+22629,PGT,16,PALAKKAD JN,1,17:37,17:40,3.0,1543,2,schedules_dict.json
+22629,TUP,18,TIRUPPUR,1,20:23,20:25,2.0,1647,2,schedules_dict.json
+22629,ED,19,ERODE JN,1,21:20,21:25,5.0,1698,2,schedules_dict.json
+22629,KRR,20,KARUR,1,22:33,22:35,2.0,1763,2,schedules_dict.json
+22630,KRR,6,KARUR,1,12:18,12:20,2.0,297,1,schedules_dict.json
+22630,ED,7,ERODE JN,1,13:20,13:25,5.0,362,1,schedules_dict.json
+22630,TUP,8,TIRUPPUR,1,14:08,14:10,2.0,412,1,schedules_dict.json
+22630,PGT,10,PALAKKAD JN,1,16:07,16:10,3.0,517,1,schedules_dict.json
+22637,MAP,7,MORAPPUR,1,17:34,17:35,1.0,268,1,schedules_dict.json
+22637,BQI,8,BOMMIDI,1,17:54,17:55,1.0,290,1,schedules_dict.json
+22637,SA,9,SALEM JN,1,18:32,18:35,3.0,334,1,schedules_dict.json
+22637,SGE,10,SANKARIDURG,1,19:14,19:15,1.0,375,1,schedules_dict.json
+22637,ED,11,ERODE JN,1,19:40,19:45,5.0,396,1,schedules_dict.json
+22637,TUP,12,TIRUPPUR,1,20:28,20:30,2.0,446,1,schedules_dict.json
+22637,PTJ,14,PODANUR JN,1,21:44,21:45,1.0,503,1,schedules_dict.json
+22637,PGT,15,PALAKKAD JN,1,22:52,22:55,3.0,551,1,schedules_dict.json
+22638,PGT,15,PALAKKAD JN,1,05:55,06:00,5.0,351,2,schedules_dict.json
+22638,PTJ,16,PODANUR JN,1,07:09,07:10,1.0,400,2,schedules_dict.json
+22638,TUP,18,TIRUPPUR,1,08:08,08:10,2.0,456,2,schedules_dict.json
+22638,ED,19,ERODE JN,1,09:05,09:10,5.0,506,2,schedules_dict.json
+22638,SGE,20,SANKARIDURG,1,09:34,09:35,1.0,527,2,schedules_dict.json
+22638,SA,21,SALEM JN,1,10:12,10:15,3.0,569,2,schedules_dict.json
+22638,BQI,22,BOMMIDI,1,10:54,10:55,1.0,612,2,schedules_dict.json
+22638,MAP,23,MORAPPUR,1,11:13,11:15,2.0,635,2,schedules_dict.json
+22639,SA,5,SALEM JN,1,01:32,01:35,3.0,334,2,schedules_dict.json
+22639,ED,6,ERODE JN,1,02:32,02:35,3.0,396,2,schedules_dict.json
+22639,TUP,7,TIRUPPUR,1,03:18,03:20,2.0,446,2,schedules_dict.json
+22639,PTJ,9,PODANUR JN,1,04:29,04:30,1.0,503,2,schedules_dict.json
+22639,PGT,10,PALAKKAD JN,1,05:17,05:20,3.0,551,2,schedules_dict.json
+22640,PGT,14,PALAKKAD JN,1,20:12,20:15,3.0,208,1,schedules_dict.json
+22640,PTJ,15,PODANUR JN,1,21:39,21:40,1.0,257,1,schedules_dict.json
+22640,TUP,17,TIRUPPUR,1,22:33,22:35,2.0,313,1,schedules_dict.json
+22640,ED,18,ERODE JN,1,23:15,23:20,5.0,363,1,schedules_dict.json
+22640,SA,19,SALEM JN,1,00:12,00:15,3.0,426,2,schedules_dict.json
+22641,PGT,11,PALAKKAD JN,1,00:07,00:10,3.0,357,2,schedules_dict.json
+22641,TUP,13,TIRUPPUR,1,02:18,02:20,2.0,462,2,schedules_dict.json
+22641,ED,14,ERODE JN,1,03:10,03:15,5.0,512,2,schedules_dict.json
+22641,SA,15,SALEM JN,1,04:12,04:15,3.0,575,2,schedules_dict.json
+22642,SA,21,SALEM JN,1,07:37,07:40,3.0,1987,3,schedules_dict.json
+22642,ED,22,ERODE JN,1,08:40,08:45,5.0,2049,3,schedules_dict.json
+22642,TUP,23,TIRUPPUR,1,09:28,09:30,2.0,2099,3,schedules_dict.json
+22642,PGT,25,PALAKKAD JN,1,11:37,11:40,3.0,2204,3,schedules_dict.json
+22643,PGT,4,PALAKKAD JN,1,19:52,19:55,3.0,152,1,schedules_dict.json
+22643,TUP,6,TIRUPPUR,1,22:13,22:15,2.0,256,1,schedules_dict.json
+22643,ED,7,ERODE JN,1,23:00,23:05,5.0,307,1,schedules_dict.json
+22643,SA,8,SALEM JN,1,00:02,00:05,3.0,369,2,schedules_dict.json
+22644,SA,32,SALEM JN,1,07:37,07:40,3.0,2419,3,schedules_dict.json
+22644,ED,33,ERODE JN,1,08:40,08:45,5.0,2481,3,schedules_dict.json
+22644,TUP,34,TIRUPPUR,1,09:28,09:30,2.0,2531,3,schedules_dict.json
+22644,PGT,36,PALAKKAD JN,1,11:37,11:40,3.0,2636,3,schedules_dict.json
+22645,SA,30,SALEM JN,1,03:52,03:55,3.0,2076,3,schedules_dict.json
+22645,ED,31,ERODE JN,1,04:55,05:00,5.0,2138,3,schedules_dict.json
+22645,TUP,32,TIRUPPUR,1,05:43,05:45,2.0,2189,3,schedules_dict.json
+22645,PGT,34,PALAKKAD JN,1,07:55,08:00,5.0,2293,3,schedules_dict.json
+22646,PGT,16,PALAKKAD JN,1,13:45,13:50,5.0,351,1,schedules_dict.json
+22646,TUP,18,TIRUPPUR,1,16:08,16:10,2.0,456,1,schedules_dict.json
+22646,ED,19,ERODE JN,1,17:00,17:05,5.0,506,1,schedules_dict.json
+22646,SA,20,SALEM JN,1,18:02,18:05,3.0,568,1,schedules_dict.json
+22647,SA,33,SALEM JN,1,03:52,03:55,3.0,1929,3,schedules_dict.json
+22647,ED,34,ERODE JN,1,04:55,05:00,5.0,1992,3,schedules_dict.json
+22647,TUP,35,TIRUPPUR,1,05:43,05:45,2.0,2042,3,schedules_dict.json
+22647,PGT,37,PALAKKAD JN,1,07:55,08:00,5.0,2147,3,schedules_dict.json
+22648,PGT,17,PALAKKAD JN,1,13:45,13:50,5.0,365,1,schedules_dict.json
+22648,TUP,19,TIRUPPUR,1,16:08,16:10,2.0,470,1,schedules_dict.json
+22648,ED,20,ERODE JN,1,17:00,17:05,5.0,520,1,schedules_dict.json
+22648,SA,21,SALEM JN,1,18:02,18:05,3.0,583,1,schedules_dict.json
+22649,MAP,8,MORAPPUR,1,02:59,03:00,1.0,268,2,schedules_dict.json
+22649,BQI,9,BOMMIDI,1,03:24,03:25,1.0,290,2,schedules_dict.json
+22649,SA,10,SALEM JN,1,04:12,04:15,3.0,334,2,schedules_dict.json
+22649,SGE,11,SANKARIDURG,1,04:54,04:55,1.0,375,2,schedules_dict.json
+22649,ED,12,ERODE JN,1,05:50,--,,396,2,schedules_dict.json
+22650,ED,1,ERODE JN,1,--,21:00,,0,1,schedules_dict.json
+22650,SGE,2,SANKARIDURG,1,21:24,21:25,1.0,22,1,schedules_dict.json
+22650,SA,3,SALEM JN,1,21:57,22:00,3.0,63,1,schedules_dict.json
+22650,BQI,4,BOMMIDI,1,22:34,22:35,1.0,106,1,schedules_dict.json
+22650,MAP,5,MORAPPUR,1,22:59,23:00,1.0,129,1,schedules_dict.json
+22650,SLY,6,SAMALPATTI,1,23:23,23:25,2.0,153,1,schedules_dict.json
+22651,SA,7,SALEM JN,1,02:35,02:40,5.0,334,2,schedules_dict.json
+22651,NMKL,8,NAMAKKAL,1,03:39,03:40,1.0,385,2,schedules_dict.json
+22651,MONR,9,MOHANUR,1,03:59,04:00,1.0,403,2,schedules_dict.json
+22651,KRR,10,KARUR,1,04:23,04:25,2.0,419,2,schedules_dict.json
+22651,UDT,14,UDUMALAIPPETTAI,1,07:23,07:25,2.0,585,2,schedules_dict.json
+22651,POY,15,POLLACHI JN,1,07:52,07:55,3.0,614,2,schedules_dict.json
+22651,PGT,17,PALAKKAD JN,1,09:30,--,,672,2,schedules_dict.json
+22652,PGT,1,PALAKKAD JN,1,--,16:10,,0,1,schedules_dict.json
+22652,POY,3,POLLACHI JN,1,17:12,17:15,3.0,58,1,schedules_dict.json
+22652,UDT,4,UDUMALAIPPETTAI,1,17:44,17:45,1.0,88,1,schedules_dict.json
+22652,KRR,8,KARUR,1,20:58,21:00,2.0,254,1,schedules_dict.json
+22652,MONR,9,MOHANUR,1,21:19,21:20,1.0,269,1,schedules_dict.json
+22652,NMKL,10,NAMAKKAL,1,21:34,21:35,1.0,287,1,schedules_dict.json
+22652,RASP,11,RASIPURAM,1,21:59,22:00,1.0,313,1,schedules_dict.json
+22652,SA,12,SALEM JN,1,22:35,22:40,5.0,339,1,schedules_dict.json
+22652,MAP,13,MORAPPUR,1,23:28,23:30,2.0,405,1,schedules_dict.json
+22665,SA,4,SALEM JN,1,17:52,17:55,3.0,269,1,schedules_dict.json
+22665,ED,5,ERODE JN,1,18:57,19:00,3.0,331,1,schedules_dict.json
+22665,TUP,6,TIRUPPUR,1,19:43,19:45,2.0,382,1,schedules_dict.json
+22665,CBF,7,COIMBATORE NRTH,1,20:28,20:30,2.0,429,1,schedules_dict.json
+22666,TUP,2,TIRUPPUR,1,06:23,06:25,2.0,51,1,schedules_dict.json
+22666,ED,3,ERODE JN,1,07:10,07:15,5.0,101,1,schedules_dict.json
+22666,SA,4,SALEM JN,1,08:07,08:10,3.0,164,1,schedules_dict.json
+22667,KRR,9,KARUR,1,04:13,04:15,2.0,370,2,schedules_dict.json
+22667,ED,10,ERODE JN,1,05:12,05:15,3.0,436,2,schedules_dict.json
+22667,TUP,11,TIRUPPUR,1,06:03,06:05,2.0,486,2,schedules_dict.json
+22668,TUP,2,TIRUPPUR,1,20:08,20:10,2.0,51,1,schedules_dict.json
+22668,ED,3,ERODE JN,1,20:52,20:55,3.0,101,1,schedules_dict.json
+22668,KRR,4,KARUR,1,21:58,22:00,2.0,166,1,schedules_dict.json
+22669,PGT,4,PALAKKAD JN,1,03:07,03:10,3.0,152,2,schedules_dict.json
+22669,TUP,6,TIRUPPUR,1,05:28,05:30,2.0,256,2,schedules_dict.json
+22669,ED,7,ERODE JN,1,06:30,06:35,5.0,307,2,schedules_dict.json
+22669,SA,8,SALEM JN,1,07:22,07:25,3.0,369,2,schedules_dict.json
+22670,SA,30,SALEM JN,1,14:02,14:05,3.0,2680,3,schedules_dict.json
+22670,ED,31,ERODE JN,1,15:15,15:20,5.0,2743,3,schedules_dict.json
+22670,TUP,32,TIRUPPUR,1,16:03,16:05,2.0,2793,3,schedules_dict.json
+22670,PGT,34,PALAKKAD JN,1,18:25,18:30,5.0,2898,3,schedules_dict.json
+22677,SA,3,SALEM JN,1,19:47,19:50,3.0,276,1,schedules_dict.json
+22677,ED,4,ERODE JN,1,20:47,20:50,3.0,339,1,schedules_dict.json
+22677,TUP,5,TIRUPPUR,1,21:33,21:35,2.0,389,1,schedules_dict.json
+22677,PGT,7,PALAKKAD JN,1,23:42,23:45,3.0,494,1,schedules_dict.json
+22678,PGT,7,PALAKKAD JN,1,19:32,19:35,3.0,365,1,schedules_dict.json
+22678,TUP,9,TIRUPPUR,1,21:58,22:00,2.0,470,1,schedules_dict.json
+22678,ED,10,ERODE JN,1,22:40,22:45,5.0,520,1,schedules_dict.json
+22678,SA,11,SALEM JN,1,23:42,23:45,3.0,583,1,schedules_dict.json
+22815,SA,16,SALEM JN,1,12:47,12:50,3.0,1786,2,schedules_dict.json
+22815,ED,17,ERODE JN,1,13:55,14:00,5.0,1849,2,schedules_dict.json
+22815,TUP,18,TIRUPPUR,1,14:43,14:45,2.0,1899,2,schedules_dict.json
+22815,PGT,20,PALAKKAD JN,1,16:55,17:00,5.0,2003,2,schedules_dict.json
+22816,PGT,4,PALAKKAD JN,1,11:12,11:15,3.0,152,1,schedules_dict.json
+22816,TUP,6,TIRUPPUR,1,14:08,14:10,2.0,256,1,schedules_dict.json
+22816,ED,7,ERODE JN,1,15:00,15:05,5.0,307,1,schedules_dict.json
+22816,SA,8,SALEM JN,1,16:07,16:10,3.0,369,1,schedules_dict.json
+22837,SA,23,SALEM JN,1,01:22,01:25,3.0,1886,3,schedules_dict.json
+22837,ED,24,ERODE JN,1,02:20,02:25,5.0,1948,3,schedules_dict.json
+22837,PGT,26,PALAKKAD JN,1,06:05,06:15,10.0,2103,3,schedules_dict.json
+22838,PGT,2,PALAKKAD JN,1,01:57,02:00,3.0,152,2,schedules_dict.json
+22838,ED,4,ERODE JN,1,05:10,05:15,5.0,307,2,schedules_dict.json
+22838,SA,5,SALEM JN,1,06:12,06:15,3.0,369,2,schedules_dict.json
+22851,SA,25,SALEM JN,1,21:27,21:30,3.0,1918,2,schedules_dict.json
+22851,ED,26,ERODE JN,1,22:40,22:45,5.0,1981,2,schedules_dict.json
+22851,TUP,27,TIRUPPUR,1,23:28,23:30,2.0,2031,2,schedules_dict.json
+22851,PGT,29,PALAKKAD JN,1,02:00,02:05,5.0,2136,3,schedules_dict.json
+22852,PGT,11,PALAKKAD JN,1,04:40,04:45,5.0,351,2,schedules_dict.json
+22852,TUP,13,TIRUPPUR,1,07:13,07:15,2.0,456,2,schedules_dict.json
+22852,ED,14,ERODE JN,1,08:05,08:10,5.0,506,2,schedules_dict.json
+22852,SA,15,SALEM JN,1,09:02,09:05,3.0,569,2,schedules_dict.json

@@ -1,0 +1,193 @@
+{
+  "total_stations": 8805,
+  "total_trains": 2858,
+  "total_route_segments": 62123,
+  "stations": {},
+  "trains": {},
+  "top_stations": [
+    {
+      "station_code": "CNB",
+      "train_count": 320,
+      "station_name": "KANPUR CENTRAL"
+    },
+    {
+      "station_code": "ST",
+      "train_count": 315,
+      "station_name": "SURAT"
+    },
+    {
+      "station_code": "BRC",
+      "train_count": 311,
+      "station_name": "VADODARA JN"
+    },
+    {
+      "station_code": "BZA",
+      "train_count": 300,
+      "station_name": "VIJAYAWADA JN"
+    },
+    {
+      "station_code": "ET",
+      "train_count": 287,
+      "station_name": "ITARSI JN"
+    },
+    {
+      "station_code": "ADI",
+      "train_count": 273,
+      "station_name": "AHMEDABAD JN"
+    },
+    {
+      "station_code": "BSL",
+      "train_count": 269,
+      "station_name": "BHUSAVAL JN"
+    },
+    {
+      "station_code": "DDU",
+      "train_count": 266,
+      "station_name": "DD UPADHYAYA JN"
+    },
+    {
+      "station_code": "NDLS",
+      "train_count": 245,
+      "station_name": "NEW DELHI"
+    },
+    {
+      "station_code": "VGLB",
+      "train_count": 242,
+      "station_name": "V LAKSHMIBAI"
+    },
+    {
+      "station_code": "LKO",
+      "train_count": 236,
+      "station_name": "LUCKNOW"
+    },
+    {
+      "station_code": "NGP",
+      "train_count": 230,
+      "station_name": "NAGPUR"
+    },
+    {
+      "station_code": "KYN",
+      "train_count": 229,
+      "station_name": "KALYAN JN"
+    },
+    {
+      "station_code": "BPL",
+      "train_count": 224,
+      "station_name": "BHOPAL JN"
+    },
+    {
+      "station_code": "BBS",
+      "train_count": 209,
+      "station_name": "BHUBANESWAR"
+    },
+    {
+      "station_code": "PRYJ",
+      "train_count": 205,
+      "station_name": "PRAYAGRAJ JN."
+    },
+    {
+      "station_code": "PUNE",
+      "train_count": 204,
+      "station_name": "PUNE JN"
+    },
+    {
+      "station_code": "UMB",
+      "train_count": 200,
+      "station_name": "AMBALA CANT JN"
+    },
+    {
+      "station_code": "BSB",
+      "train_count": 192,
+      "station_name": "VARANASI JN"
+    },
+    {
+      "station_code": "VSKP",
+      "train_count": 191,
+      "station_name": "VISHAKAPATNAM"
+    }
+  ],
+  "longest_routes": [
+    {
+      "train_number": 18237,
+      "num_stations": 85,
+      "first_station": "KRBA",
+      "last_station": "ASR",
+      "train_name": "CHATTISGARH EXP"
+    },
+    {
+      "train_number": 15909,
+      "num_stations": 83,
+      "first_station": "DBRG",
+      "last_station": "LGH",
+      "train_name": "AVADH ASSAM EXP"
+    },
+    {
+      "train_number": 11058,
+      "num_stations": 82,
+      "first_station": "ASR",
+      "last_station": "CSMT",
+      "train_name": "ASR CSMT EXP"
+    },
+    {
+      "train_number": 15910,
+      "num_stations": 82,
+      "first_station": "LGH",
+      "last_station": "DBRG",
+      "train_name": "AVADH ASSAM EXP"
+    },
+    {
+      "train_number": 14030,
+      "num_stations": 81,
+      "first_station": "MUT",
+      "last_station": "SGNR",
+      "train_name": "MUT SGNR EXPRESS"
+    },
+    {
+      "train_number": 13152,
+      "num_stations": 80,
+      "first_station": "JAT",
+      "last_station": "KOAA",
+      "train_name": "KOLKATA EXPRESS"
+    },
+    {
+      "train_number": 13352,
+      "num_stations": 80,
+      "first_station": "ALLP",
+      "last_station": "DHN",
+      "train_name": "ALLP DHN EXPRES"
+    },
+    {
+      "train_number": 13151,
+      "num_stations": 79,
+      "first_station": "KOAA",
+      "last_station": "JAT",
+      "train_name": "KOAA JAT EXPRES"
+    },
+    {
+      "train_number": 18238,
+      "num_stations": 78,
+      "first_station": "ASR",
+      "last_station": "BSP",
+      "train_name": "CHHATISGARH EXP"
+    },
+    {
+      "train_number": 19038,
+      "num_stations": 78,
+      "first_station": "BJU",
+      "last_station": "BDTS",
+      "train_name": "AVADH EXPRESS"
+    }
+  ],
+  "train_types": {
+    "INTERCITY EXP": 50,
+    "RAJYA RANI EXP": 10,
+    "JANSHATABDI EXP": 9,
+    "SHATABDI EXP": 8,
+    "RAJDHANI EXPRES": 6,
+    "MARUDHAR EXP": 6,
+    "HUMSAFAR EXP": 6,
+    "RAJDHANI EXP": 5,
+    "AMARNATH EXP": 5,
+    "SAMPARK KRANTI": 5
+  }
+}

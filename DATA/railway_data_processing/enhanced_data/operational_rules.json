@@ -1,0 +1,89 @@
+{
+  "minimum_headway": 3,  
+  "maximum_headway": 15,  
+  "signal_clearance_time": 2,  
+
+  "platform_occupancy_time": {
+    "RAJDHANI": 7,
+    "SHATABDI": 6,
+    "EXPRESS": 5,
+    "PASSENGER": 3,
+    "MEMU": 2,
+    "GOODS": 8,
+    "DEFAULT": 4
+  },
+
+  "train_priority": {
+    "RAJDHANI": 1,
+    "SHATABDI": 2,
+    "MAIL_EXPRESS": 3,
+    "SUPERFAST": 4,
+    "PASSENGER": 5,
+    "MEMU": 6,
+    "SUBURBAN": 7,
+    "GOODS": 8
+  },
+
+  "crossing_rules": {
+    "priority_order": [
+      "RAJDHANI",
+      "SHATABDI",
+      "MAIL_EXPRESS",
+      "SUPERFAST",
+      "PASSENGER",
+      "MEMU",
+      "SUBURBAN",
+      "GOODS"
+    ],
+    "crossing_station_min_distance": 50,
+    "preferred_crossing_stations": [
+      "JUNCTION",
+      "TERMINAL",
+      "MAJOR_STATION"
+    ],
+    "max_wait_time": 30
+  },
+
+  "overtaking_rules": {
+    "min_speed_difference": 20,
+    "min_distance_between_stations": 10,
+    "allowed_train_types": ["RAJDHANI", "SHATABDI", "MAIL_EXPRESS"]
+  },
+
+  "delay_management": {
+    "minor_delay_threshold": 5,
+    "major_delay_threshold": 15,
+    "recovery_strategies": [
+      "reduce_dwell_time",
+      "reschedule_crossing",
+      "prioritize_fast_trains"
+    ]
+  },
+
+  "emergency_rules": {
+    "block_maintenance_buffer": 10,
+    "disaster_recovery_protocol": [
+      "stop_all_trains",
+      "alert_controllers",
+      "reroute_if_possible"
+    ]
+  },
+
+  "station_rules": {
+    "default_dwell_time": 2,
+    "major_station_dwell_time": 5,
+    "junction_dwell_time": 7
+  },
+
+  "speed_restrictions": {
+    "weather_conditions": {
+      "HEAVY_RAIN": -20,
+      "FOG": -30,
+      "STORM": -40
+    },
+    "track_conditions": {
+      "WORK_IN_PROGRESS": -30,
+      "SPEED_RESTRICTION_ZONE": -40
+    }
+  }
+}

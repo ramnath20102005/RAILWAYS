@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "total_checks": 7,
+    "passed": 7,
+    "warnings": 0,
+    "failed": 0,
+    "info": 0,
+    "run_timestamp": "2025-09-15T21:25:28.248857"
+  },
+  "checks": [
+    {
+      "check": "Trains - Missing train_number",
+      "status": "PASS",
+      "message": "0 records with missing train_number",
+      "timestamp": "2025-09-15T21:25:28.239518"
+    },
+    {
+      "check": "Trains - Missing train_name",
+      "status": "PASS",
+      "message": "0 records with missing train_name",
+      "timestamp": "2025-09-15T21:25:28.239774"
+    },
+    {
+      "check": "Trains - Missing priority",
+      "status": "PASS",
+      "message": "0 records with missing priority",
+      "timestamp": "2025-09-15T21:25:28.239887"
+    },
+    {
+      "check": "Stations - Missing station_code",
+      "status": "PASS",
+      "message": "0 records with missing station_code",
+      "timestamp": "2025-09-15T21:25:28.240353"
+    },
+    {
+      "check": "Stations - Missing station_name",
+      "status": "PASS",
+      "message": "0 records with missing station_name",
+      "timestamp": "2025-09-15T21:25:28.240739"
+    },
+    {
+      "check": "Train Priorities",
+      "status": "PASS",
+      "message": "0 trains with invalid priority values",
+      "timestamp": "2025-09-15T21:25:28.243533"
+    },
+    {
+      "check": "Route-Train Consistency",
+      "status": "PASS",
+      "message": "Routes reference 0 non-existent trains",
+      "timestamp": "2025-09-15T21:25:28.248672"
+    }
+  ],
+  "issues": []
+}

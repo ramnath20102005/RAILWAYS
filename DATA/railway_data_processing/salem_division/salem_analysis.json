@@ -1,0 +1,20 @@
+{
+  "station_count": 21199,
+  "section_count": 21577,
+  "sample_station": {
+    "code": "WEL",
+    "name": "Wellington",
+    "lat": 11.3560782,
+    "lon": 76.7861039,
+    "osm_id": 279318169
+  },
+  "sample_section": {
+    "from": "NODE_288361784",
+    "to": "NODE_288361819",
+    "block_type": "Absolute",
+    "distance_km": 0.4,
+    "electrified": "Y"
+  },
+  "sample_route": "['NODE_288361784', 'NODE_288361819', 'NODE_1436217806', 'NODE_4501462325', 'NODE_4501462296']",
+  "route_count": 2631
+}
